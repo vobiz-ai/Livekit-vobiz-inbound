@@ -38,8 +38,8 @@ The agent uses LiveKit Inference for speech and language models, so you don't ne
 ### 1. Clone the repo and install
 
 ```bash
-git clone https://github.com/vobiz-ai/Livekit-vobiz-inbound.git
-cd Livekit-vobiz-inbound
+git clone https://github.com/vobiz-ai/vobiz-livekit-inbound.git
+cd vobiz-livekit-inbound
 uv venv && uv pip install -r requirements.txt
 cp .env.example .env.local
 ```
@@ -101,14 +101,14 @@ To change the voice, models or prompt, edit `agent_inbound.py`.
 ## Learn more
 
 - [Docs page for this example](https://www.vobiz.ai/docs/examples/livekit-vobiz-inbound)
-- [LiveKit outbound voice agent over Vobiz SIP](https://github.com/vobiz-ai/LiveKit-Vobiz-Outbound): place calls from a LiveKit agent too.
-- [LiveKit call transfer: send callers to staff](https://github.com/vobiz-ai/Vobiz-Livekit-Call-Transfer-Example): transfer callers to a person.
+- [LiveKit outbound voice agent over Vobiz SIP](https://github.com/vobiz-ai/vobiz-livekit-outbound): place calls from a LiveKit agent too.
+- [LiveKit call transfer: send callers to staff](https://github.com/vobiz-ai/vobiz-livekit-call-transfer): transfer callers to a person.
 - [Route inbound phone calls to your AI agent](https://www.vobiz.ai/docs/guides/ai-voice-agent/inbound): the inbound pattern for any AI platform.
 - [LiveKit and Vobiz: real-time AI calls on SIP](https://www.vobiz.ai/docs/integrations/livekit): the full Vobiz and LiveKit setup guide.
 
 ## Support
 
-- **A problem with this example:** [open an issue](https://github.com/vobiz-ai/Livekit-vobiz-inbound/issues).
+- **A problem with this example:** [open an issue](https://github.com/vobiz-ai/vobiz-livekit-inbound/issues).
 - **Your account, your numbers or a live call:** in the [Vobiz Console](https://console.vobiz.ai), click **Support** > **Submit a Ticket**. Include the call UUID and the time of the call. Never share your Auth Token.
 - **Platform status:** [status.vobiz.ai](https://status.vobiz.ai)
 
